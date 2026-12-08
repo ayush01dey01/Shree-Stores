@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Stores | Fresh Local Groceries & Daily Essentials</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .filter-btn.active {
+            background-color: #15803d;
+            color: #ffffff;
+            border-color: #15803d;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-green-100 selection:text-green-900">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-green-800 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+        Same-Day Local Delivery Available • Call or WhatsApp to Order: 
+        <a href="tel:+917350299368" class="underline font-bold ml-1">+91 7350299368</a>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <!-- Brand Name (Text-based as instructed: no custom logo generated) -->
+            <a href="#home" class="flex items-center gap-2">
+                <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-green-800">Shree Stores</span>
+                <span class="hidden sm:inline-block text-xs font-semibold uppercase tracking-wider bg-green-100 text-green-800 px-2 py-0.5 rounded">Grocery</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#home" class="hover:text-green-700 transition">Home</a>
+                <a href="#about" class="hover:text-green-700 transition">About Us</a>
+                <a href="#products" class="hover:text-green-700 transition">Products & Stock</a>
+                <a href="#contact" class="hover:text-green-700 transition">Contact</a>
+            </nav>
+
+            <!-- Action Button -->
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/917350299368?text=Hello%20Shree%20Stores,%20I%20would%20like%20to%20place%20a%20grocery%20order." target="_blank" rel="noopener noreferrer" class="bg-green-700 hover:bg-green-800 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg transition shadow-sm">
+                    Order on WhatsApp
+                </a>
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-3 space-y-2 text-sm font-semibold text-slate-700">
+            <a href="#home" class="block py-1.5 hover:text-green-700">Home</a>
+            <a href="#about" class="block py-1.5 hover:text-green-700">About Us</a>
+            <a href="#products" class="block py-1.5 hover:text-green-700">Products & Stock</a>
+            <a href="#contact" class="block py-1.5 hover:text-green-700">Contact</a>
+        </div>
+    </header>
+
+    <!-- Homepage Hero Section -->
+    <section id="home" class="bg-gradient-to-b from-green-50 to-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-green-700 bg-green-100 px-3 py-1 rounded-full mb-4">
+                    Your Trusted Neighborhood Kirana & Grocery Store
+                </span>
+                <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight mb-4">
+                    Daily Essentials, Fresh Staples & Live Stock Updates.
+                </h1>
+                <p class="text-slate-600 text-base sm:text-lg mb-8 leading-relaxed">
+                    Check real-time product availability at <strong>Shree Stores</strong> before you step out, or send your grocery list directly on WhatsApp for quick doorstep delivery.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#products" class="bg-green-700 hover:bg-green-800 text-white font-semibold px-6 py-3 rounded-lg transition shadow-sm">
+                        Check Available Products
+                    </a>
+                    <a href="tel:+917350299368" class="bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-6 py-3 rounded-lg transition">
+                        Call +91 7350299368
+                    </a>
+                </div>
+            </div>
+
+            <!-- Store Quick-Status Card -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+                    <div>
+                        <h2 class="font-bold text-lg text-slate-900">Today's Store Overview</h2>
+                        <p class="text-xs text-slate-500">Updated daily for local shoppers</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-green-700 bg-green-100 px-2.5 py-1 rounded-full">
+                        <span class="w-2 h-2 rounded-full bg-green-600"></span> Open Today
+                    </span>
+                </div>
+                <div class="grid grid-cols-3 gap-3 text-center mb-6">
+                    <div class="bg-green-50 p-3 rounded-xl border border-green-100">
+                        <div id="count-instock" class="text-2xl font-extrabold text-green-700">0</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">In Stock</div>
+                    </div>
+                    <div class="bg-amber-50 p-3 rounded-xl border border-amber-100">
+                        <div id="count-limited" class="text-2xl font-extrabold text-amber-700">0</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">Limited Stock</div>
+                    </div>
+                    <div class="bg-rose-50 p-3 rounded-xl border border-rose-100">
+                        <div id="count-outofstock" class="text-2xl font-extrabold text-rose-700">0</div>
+                        <div class="text-xs font-medium text-slate-600 mt-0.5">Out of Stock</div>
+                    </div>
+                </div>
+                <div class="space-y-2.5 text-sm text-slate-600">
+                    <div class="flex justify-between">
+                        <span class="font-medium text-slate-800">Store Hours:</span>
+                        <span>7:30 AM – 10:00 PM (All Days)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-medium text-slate-800">Direct Order Line:</span>
+                        <span class="font-semibold text-green-700">+91 7350299368</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-medium text-slate-800">Payment Modes:</span>
+                        <span>UPI, Cash, Cards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-14 sm:py-16 bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="max-w-3xl">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">About Shree Stores</h2>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    Shree Stores is a community-focused neighborhood grocery store dedicated to supplying clean, quality grains, pulses, dairy products, cooking oils, snacks, and household essentials at fair everyday prices. Our goal is to save local families time by keeping our stock transparent and offering fast phone and WhatsApp ordering.
+                </p>
+            </div>
+            <div class="grid sm:grid-cols-3 gap-6 mt-8">
+                <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5">1. Transparent Availability</h3>
+                    <p class="text-sm text-slate-600">See exactly what is In Stock, running low (Limited Stock), or temporarily Out of Stock before visiting.</p>
+                </div>
+                <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5">2. Quality Checked Staples</h3>
+                    <p class="text-sm text-slate-600">Carefully sourced rice, wheat flour, dals, and spices stored hygienically for daily home cooking.</p>
+                </div>
+                <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1.5">3. Easy Phone & WhatsApp Orders</h3>
+                    <p class="text-sm text-slate-600">No complicated app downloads—just pick available items and send your order directly to +91 7350299368.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products & Availability Section -->
+    <section id="products" class="py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Products by Availability</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">Filter items by real-time stock status or search by product name.</p>
+                </div>
+
+                <!-- Search Input -->
+                <div class="w-full md:w-72">
+                    <input type="text" id="search-input" placeholder="Search rice, milk, oil, dal..." class="w-full px-4 py-2.5 text-sm bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600">
+                </div>
+            </div>
+
+            <!-- Availability Filter Tabs -->
+            <div class="flex flex-wrap items-center gap-2 mb-8">
+                <button data-status="all" class="filter-btn active px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    All Products
+                </button>
+                <button data-status="In Stock" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    In Stock Only
+                </button>
+                <button data-status="Limited Stock" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    Limited Stock
+                </button>
+                <button data-status="Out of Stock" class="filter-btn px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition">
+                    Out of Stock
+                </button>
+            </div>
+
+            <!-- Products Grid (Populated via JS) -->
+            <div id="product-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Product cards render here -->
+            </div>
+
+            <!-- Empty State Message -->
+            <div id="empty-state" class="hidden text-center py-12 bg-white rounded-xl border border-slate-200">
+                <p class="text-slate-600 font-medium">No products match your current filter or search.</p>
+                <button id="reset-filters" class="mt-3 text-sm font-semibold text-green-700 underline">Show all products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Quick Inquiry Section -->
+    <section id="contact" class="py-14 sm:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10">
+            <!-- Store Details -->
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">Contact & Store Location</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    Have a question about bulk monthly ration orders or restock timings for out-of-stock items? Reach out directly by phone or send an inquiry below.
+                </p>
+
+                <div class="space-y-4 text-sm">
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-bold text-slate-900">Phone & WhatsApp Orders</div>
+                        <a href="tel:+917350299368" class="text-green-700 font-bold text-base mt-1 inline-block">+91 7350299368</a>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-bold text-slate-900">Store Timings</div>
+                        <p class="text-slate-600 mt-1">Monday – Sunday: 7:30 AM to 10:00 PM</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-bold text-slate-900">Address</div>
+                        <p class="text-slate-600 mt-1">Shree Stores, Main Market Road (Local Neighborhood Delivery Zone)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Inquiry / Order List Form -->
+            <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+                <h3 class="text-xl font-bold text-slate-900 mb-2">Send a Grocery Inquiry</h3>
+                <p class="text-xs text-slate-500 mb-5">Fill out your list below to generate a direct WhatsApp message to Shree Stores.</p>
+
+                <form id="inquiry-form" class="space-y-4">
+                    <div>
+                        <label for="cust-name" class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Name</label>
+                        <input type="text" id="cust-name" required placeholder="e.g., Rahul Sharma" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600">
+                    </div>
+                    <div>
+                        <label for="cust-phone" class="block text-xs font-bold uppercase text-slate-700 mb-1">Your Phone Number</label>
+                        <input type="tel" id="cust-phone" required placeholder="e.g., 9876543210" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600">
+                    </div>
+                    <div>
+                        <label for="cust-items" class="block text-xs font-bold uppercase text-slate-700 mb-1">Items Needed / Message</label>
+                        <textarea id="cust-items" rows="3" required placeholder="e.g., 5kg Basmati Rice, 1L Sunflower Oil, 2 packets Toor Dal..." class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-green-700 hover:bg-green-800 text-white font-bold py-3 px-4 rounded-lg transition shadow-sm">
+                        Send Inquiry via WhatsApp
+                    </button>
+                    <p id="form-feedback" class="hidden text-xs font-semibold text-green-700 text-center pt-1">
+                        Opening WhatsApp with your grocery list...
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 text-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+                <span class="font-bold text-white">Shree Stores</span> — Fresh Local Groceries & Daily Essentials.
+            </div>
+            <div>
+                Contact: <a href="tel:+917350299368" class="text-white font-semibold hover:underline">+91 7350299368</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Inventory & Filtering Script -->
+    <script>
+        const products = [
+            { id: 1, name: "Premium Basmati Rice", category: "Grains & Rice", unit: "5 kg Pack", price: "₹490", status: "In Stock" },
+            { id: 2, name: "Whole Wheat Chakki Atta", category: "Flour & Staples", unit: "10 kg Bag", price: "₹420", status: "In Stock" },
+            { id: 3, name: "Unpolished Toor Dal", category: "Pulses & Lentils", unit: "1 kg Pack", price: "₹165", status: "In Stock" },
+            { id: 4, name: "Refined Sunflower Cooking Oil", category: "Oils & Ghee", unit: "1 Litre Pouch", price: "₹135", status: "In Stock" },
+            { id: 5, name: "Farm Fresh Full Cream Milk", category: "Dairy & Bakery", unit: "1 Litre", price: "₹68", status: "In Stock" },
+            { id: 6, name: "Pure Cow Ghee", category: "Oils & Ghee", unit: "500 ml Jar", price: "₹340", status: "Limited Stock" },
+            { id: 7, name: "Organic Jaggery (Gud) Blocks", category: "Sweeteners & Spices", unit: "1 kg Pack", price: "₹85", status: "Limited Stock" },
+            { id: 8, name: "Assam CTC Leaf Tea", category: "Beverages", unit: "500 g Pack", price: "₹210", status: "In Stock" },
+            { id: 9, name: "Turmeric (Haldi) & Chilli Powder Combo", category: "Sweeteners & Spices", unit: "200 g each", price: "₹140", status: "In Stock" },
+            { id: 10, name: "Brown Bread & Whole Wheat Pav", category: "Dairy & Bakery", unit: "400 g Pack", price: "₹45", status: "Limited Stock" },
+            { id: 11, name: "Alphonso Mango Pulp Tin", category: "Seasonal & Packaged", unit: "850 g Tin", price: "₹195", status: "Out of Stock" },
+            { id: 12, name: "Cold-Pressed Groundnut Oil", category: "Oils & Ghee", unit: "1 Litre Bottle", price: "₹220", status: "Out of Stock" }
+        ];
+
+        const statusOrder = { "In Stock": 1, "Limited Stock": 2, "Out of Stock": 3 };
+        let currentFilter = "all";
+        let currentSearch = "";
+
+        const productGrid = document.getElementById("product-grid");
+        const emptyState = document.getElementById("empty-state");
+        const searchInput = document.getElementById("search-input");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+
+        function updateCounts() {
+            document.getElementById("count-instock").textContent = products.filter(p => p.status === "In Stock").length;
+            document.getElementById("count-limited").textContent = products.filter(p => p.status === "Limited Stock").length;
+            document.getElementById("count-outofstock").textContent = products.filter(p => p.status === "Out of Stock").length;
+        }
+
+        function getBadgeStyle(status) {
+            if (status === "In Stock") return "bg-green-100 text-green-800 border-green-200";
+            if (status === "Limited Stock") return "bg-amber-100 text-amber-800 border-amber-200";
+            return "bg-rose-100 text-rose-800 border-rose-200";
+        }
+
+        function renderProducts() {
+            const filtered = products
+                .filter(p => {
+                    const matchesStatus = currentFilter === "all" || p.status === currentFilter;
+                    const matchesSearch = p.name.toLowerCase().includes(currentSearch.toLowerCase()) ||
+                                          p.category.toLowerCase().includes(currentSearch.toLowerCase());
+                    return matchesStatus && matchesSearch;
+                })
+                .sort((a, b) => statusOrder[a.status] - statusOrder[b.status]);
+
+            productGrid.innerHTML = "";
+
+            if (filtered.length === 0) {
+                emptyState.classList.remove("hidden");
+                return;
+            }
+            emptyState.classList.add("hidden");
+
+            filtered.forEach(item => {
+                const isOut = item.status === "Out of Stock";
+                const whatsappText = encodeURIComponent(`Hello Shree Stores, I would like to order: ${item.name} (${item.unit}) - ${item.price}`);
+                
+                const card = document.createElement("div");
+                card.className = `bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between transition hover:shadow-md ${isOut ? "opacity-75" : ""}`;
+                
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-semibold text-slate-500">${item.category}</span>
+                            <span class="text-xs font-bold px-2.5 py-0.5 rounded-full border ${getBadgeStyle(item.status)}">
+                                ${item.status}
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">${item.name}</h3>
+                        <p class="text-xs text-slate-500 mb-4">Pack Size: ${item.unit}</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-lg font-extrabold text-slate-900">${item.price}</span>
+                        ${isOut 
+                            ? `<span class="text-xs font-semibold text-slate-400 cursor-not-allowed">Restocking Soon</span>`
+                            : `<a href="https://wa.me/917350299368?text=${whatsappText}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold bg-green-700 hover:bg-green-800 text-white px-3.5 py-2 rounded-lg transition">Order Item</a>`
+                        }
+                    </div>
+                `;
+                productGrid.appendChild(card);
+            });
+        }
+
+        // Filter Tab Click Events
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                filterButtons.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                currentFilter = btn.dataset.status;
+                renderProducts();
+            });
+        });
+
+        // Search Input Event
+        searchInput.addEventListener("input", (e) => {
+            currentSearch = e.target.value;
+            renderProducts();
+        });
+
+        // Reset Filters Button
+        document.getElementById("reset-filters").addEventListener("click", () => {
+            currentFilter = "all";
+            currentSearch = "";
+            searchInput.value = "";
+            filterButtons.forEach(b => b.classList.remove("active"));
+            filterButtons[0].classList.add("active");
+            renderProducts();
+        });
+
+        // Mobile Navigation Toggle
+        document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+            document.getElementById("mobile-menu").classList.toggle("hidden");
+        });
+
+        // Inquiry Form WhatsApp Submission
+        document.getElementById("inquiry-form").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("cust-name").value.trim();
+            const phone = document.getElementById("cust-phone").value.trim();
+            const items = document.getElementById("cust-items").value.trim();
+
+            const msg = encodeURIComponent(`Hello Shree Stores,\nName: ${name}\nPhone: ${phone}\nOrder / Inquiry:\n${items}`);
+            document.getElementById("form-feedback").classList.remove("hidden");
+            window.open(`https://wa.me/917350299368?text=${msg}`, "_blank");
+        });
+
+        // Initialize
+        updateCounts();
+        renderProducts();
+    </script>
+</body>
+</html>
